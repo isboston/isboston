@@ -1,7 +1,6 @@
 ## Build & Release Engineer | DevOps
 
-Linux infrastructure, software packaging, CI/CD, and release engineering.
-Integrating AI agents into development, testing, and automation workflows.
+Linux, software packaging, CI/CD, and AI-powered engineering automation.
 
 ### Focus Areas
 
@@ -18,7 +17,7 @@ Integrating AI agents into development, testing, and automation workflows.
 
 ### Open Source
 
-- Contributions to ONLYOFFICE, Nextcloud, and other open-source projects
+- Contributor to [ONLYOFFICE](https://github.com/ONLYOFFICE), [Nextcloud](https://github.com/nextcloud), and other open-source projects
 - Maintainer of [msttcore-fonts](https://github.com/isboston/msttcore-fonts)
 
 ### Contact
