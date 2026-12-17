@@ -1,4 +1,4 @@
-## DevOps Engineer | Release Engineer Linux
+## Linux Build & Release Engineer | DevOps
 
 Focused on Linux infrastructure, CI/CD, software packaging, and deployment automation.
 
@@ -10,7 +10,7 @@ Focused on Linux infrastructure, CI/CD, software packaging, and deployment autom
 - Docker builds, optimization, and deployment
 - Automated installation, testing, and release workflows
 - Infrastructure security, SSL/TLS, and service configuration
-- AI-assisted development and automation
+- Use AI coding agents for troubleshooting, development, and testing
 
 ### Tech stack
 
