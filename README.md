@@ -17,9 +17,4 @@ Linux, software packaging, CI/CD, and AI-powered engineering automation.
 
 ### Open Source
 
-- Contributor to [ONLYOFFICE](https://github.com/ONLYOFFICE), [Nextcloud](https://github.com/nextcloud), and other open-source projects
 - Maintainer of [msttcore-fonts](https://github.com/isboston/msttcore-fonts)
-
-### Contact
-
-[Telegram](https://t.me/isboston) · [LinkedIn](https://www.linkedin.com/in/isboston/)
