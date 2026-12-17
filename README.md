@@ -1,17 +1,26 @@
-## Linux Build & Release Engineer | DevOps
+## Build & Release Engineer | DevOps
 
-Focused on Linux infrastructure, CI/CD, software packaging, and deployment automation.
+Linux infrastructure, software packaging, CI/CD, and release engineering.
+Integrating AI agents into development, testing, and automation workflows.
 
-### Focus areas
+### Focus Areas
 
-- Linux administration and troubleshooting
-- DEB/RPM packaging and cross-distribution compatibility
-- CI/CD automation with GitHub Actions
-- Docker builds, optimization, and deployment
-- Automated installation, testing, and release workflows
-- Infrastructure security, SSL/TLS, and service configuration
-- Use AI coding agents for troubleshooting, development, and testing
+- Linux infrastructure and cross-platform compatibility
+- Software packaging and distribution (DEB/RPM)
+- Docker image development and optimization
+- CI/CD and release automation
+- Automated deployment, testing, and upgrades
+- AI agents and agentic engineering workflows
 
-### Tech stack
+### Tech Stack
 
-`Linux` · `Bash` · `Docker` · `GitHub Actions` · `DEB/RPM` · `Ansible` · `CI/CD` · `systemd`
+`Linux` · `Bash` · `Docker` · `Git` · `GitHub Actions` · `DEB/RPM` · `systemd`
+
+### Open Source
+
+- Contributions to ONLYOFFICE, Nextcloud, and other open-source projects
+- Maintainer of [msttcore-fonts](https://github.com/isboston/msttcore-fonts)
+
+### Contact
+
+[Telegram](https://t.me/isboston) · [LinkedIn](https://www.linkedin.com/in/isboston/)
