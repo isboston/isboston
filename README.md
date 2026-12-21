@@ -10,7 +10,7 @@ Linux, software packaging, CI/CD, and AI-powered engineering automation.
 - CI/CD and release automation
 - Automated deployment, testing, and upgrades
 - AI agents and agentic engineering workflows
-- Maintainer of [msttcore-fonts](https://github.com/isboston/msttcore-fonts)
+- Maintainer of [msttcore-fonts](https://github.com/isboston/msttcore-fonts) [![Downloads](https://img.shields.io/github/downloads/isboston/msttcore-fonts/total)](https://github.com/isboston/msttcore-fonts/releases)
 
 ### Tech Stack
 
