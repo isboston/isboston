@@ -1,4 +1,4 @@
-## Build & Release Engineer | DevOps
+## Build & Release Engineer | DevOps | AI Automation
 
 Linux, software packaging, CI/CD, and AI-powered engineering automation.
 
@@ -9,7 +9,7 @@ Linux, software packaging, CI/CD, and AI-powered engineering automation.
 - Docker image development and optimization
 - CI/CD and release automation
 - Automated deployment, testing, and upgrades
-- AI agents and agentic engineering workflows
+- AI agent workflows for development, testing, and automation
 
 ### Tech Stack
 
@@ -17,6 +17,6 @@ Linux, software packaging, CI/CD, and AI-powered engineering automation.
 
 ### Open Source
 
-Maintainer of [msttcore-fonts](https://github.com/isboston/msttcore-fonts) — DEB/RPM packages for Microsoft TrueType Core Fonts on Linux.
+Maintainer of [msttcore-fonts](https://github.com/isboston/msttcore-fonts), a project providing DEB/RPM packages for Microsoft fonts on Linux.
 
 [![GitHub downloads](https://img.shields.io/github/downloads/isboston/msttcore-fonts/total?label=downloads&color=blue)](https://github.com/isboston/msttcore-fonts/releases)
